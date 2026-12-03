@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/**/raw/
+
+# fresh-data pilot: logs and downloaded data live outside the repo
+korven/fresh/pilot/data/
+korven/fresh/pilot/reports/
+korven/fresh/pilot/prepared/
+
+# never publish
+.env.*
+!.env.example
+.claude/
+*.pem
+*.key
+id_rsa*
+korven/fresh/pilot/tasks/private/
+korven/fresh/pilot/tasks/catalog.py
+scripts/fresh_pilot_author.py
